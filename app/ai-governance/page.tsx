@@ -168,6 +168,21 @@ export default function AiGovernance() {
         </div>
       </section>
 
+      <section className="section shell" id="applied">
+        <div className="section-heading" data-reveal>
+          <div><span className="section-kicker">05 / APPLIED TO MY OWN SYSTEMS</span><h2>The same controls, <span className="gradient-text">in the projects themselves.</span></h2></div>
+          <p>Each project has a security, privacy and compliance section that describes what the code actually does, and what it doesn&apos;t yet.</p>
+        </div>
+        <div className="skills-list" data-reveal>
+          <div className="skill-row"><h3><a href="https://github.com/mmoshabe/invoice-extractor#security-privacy-and-compliance" target="_blank" rel="noreferrer">Document AI behind the gateway</a></h3><p>Invoices reach the model only under an approved use case with an owner, an impact assessment and an expiry; tested end to end (refused without it, passed with it, both in the audit log). The AI copies fields; code decides; nothing is booked automatically.</p></div>
+          <div className="skill-row"><h3><a href="https://github.com/mmoshabe/popia-assistant#security-privacy-and-compliance" target="_blank" rel="noreferrer">RAG that can be audited</a></h3><p>Every statement cites its provision; no source, no answer. The design for client documents: a tenant filter inside retrieval, and deletion by document and by person for erasure requests (POPIA s 24, GDPR Art 17).</p></div>
+          <div className="skill-row"><h3><a href={doc("src/govkit/estate.py")} target="_blank" rel="noreferrer">Continuous checks on a real estate</a></h3><p>A read-only scan of a GitHub account or organisation (branch protection, secret scanning, dependency and secret alerts, least-privilege CI tokens, two-factor authentication), mapped to ISO/IEC 27001, SOC 2 and POPIA and written as dated evidence: the job GRC platforms such as Vanta automate.</p></div>
+        </div>
+        <p className="metric-note" style={{ position: "static", marginTop: 16 }}>
+          Running a real tool through the gateway found a real bug: the current Anthropic Python SDK sends its key as a bearer token, which the gateway refused. Fixed, with a test.
+        </p>
+      </section>
+
       <section className="contact-section shell" id="contact">
         <div className="contact-card" data-reveal>
           <span className="section-kicker">NEED THIS FOR YOUR TEAM?</span>
