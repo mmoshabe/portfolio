@@ -17,12 +17,12 @@ const metrics = [
   { value: "8/8", label: "automated controls passing, with dated evidence" },
   { value: "6", label: "frameworks mapped to one control set" },
   { value: "20+", label: "AI-generated legal errors caught before training" },
-  { value: "100%", label: "recall on 340 test messages, every data class" },
+  { value: "100%", label: "recall on 415 test messages, every data class" },
 ];
 
 const gateway = [
   { icon: ShieldBan, title: "Blocks", text: "Card numbers, API keys and health information never reach the AI, unless an approved, unexpired use case allows health data." },
-  { icon: EyeOff, title: "Masks and restores", text: "SA ID numbers, IBANs, emails and phone numbers become tokens like [EMAIL_1] before the prompt leaves, and are put back in the reply." },
+  { icon: EyeOff, title: "Masks and restores", text: "SA ID, US SSN, UK NI, Australian TFN, Canadian SIN and Aadhaar numbers, IBANs, emails and phones become tokens like [EMAIL_1] before the prompt leaves, and are put back in the reply." },
   { icon: FileCheck2, title: "Checks the reply", text: "Card numbers or keys the model writes itself are redacted before anyone sees them." },
   { icon: ScrollText, title: "Tamper-evident audit", text: "A hash-chained log of every decision, with counts and classes only, never the values. Editing a line is detected." },
   { icon: Workflow, title: "Works with no-code", text: "n8n, Make and Zapier call /v1/scan before sending text anywhere; coding agents just change their base URL." },
@@ -48,6 +48,8 @@ const modules = [
   ["07", "Incident response playbook", "First hour, containment, and the deadline under each law", "docs/07-incident-response-playbook.md"],
   ["08", "Post-incident report", "Template plus a completed, blameless example", "docs/08-post-incident-report-template.md"],
   ["09", "Scenarios and exercises", "12 scenarios, a quiz, a tabletop script, every answer key", "docs/09-scenarios-exercises-and-answers.md"],
+  ["10", "Certification and compliance programmes", "SOC 2, ISO 27001, PCI DSS, HIPAA, GDPR: who decides, the route, the systems needed", "docs/10-certification-and-compliance-programmes.md"],
+  ["11", "Global compliance atlas", "EU, UK, US, Australia, Canada and more: breach deadlines, government supplier schemes, NGO work, AI rules", "docs/11-global-compliance-atlas.md"],
 ];
 
 export default function AiGovernance() {
@@ -107,7 +109,7 @@ export default function AiGovernance() {
           ))}
         </div>
         <p className="metric-note" style={{ position: "static", marginTop: 16 }}>
-          Detector evaluation: 340 generated messages, half of them hard negatives (order numbers that look like cards, part numbers shaped like diagnosis codes).
+          Detector evaluation: 415 generated messages, more than half of them hard negatives (order numbers that look like cards, part numbers shaped like diagnosis codes).
           100% recall for every data class; one false alarm, on the safe side. Names and street addresses aren&apos;t detected: stated as a limit, not hidden.
         </p>
       </section>
@@ -136,7 +138,7 @@ export default function AiGovernance() {
       <section className="section shell" id="training">
         <div className="section-heading" data-reveal>
           <div><span className="section-kicker">03 / TRAINING PACK</span><h2>Practical, scenario-based, <span className="gradient-text">and referenced.</span></h2></div>
-          <p>Ten modules and five annexures, as Markdown and as Word files for a shared drive. Every module ends with the exact sources it cites; a test fails if a citation doesn&apos;t resolve.</p>
+          <p>Twelve modules and five annexures, as Markdown and as Word files for a shared drive. A South African case company, built for teams serving clients anywhere: a global atlas covers the EU, UK, US, Australia, Canada and more. Every module ends with the exact sources it cites; a test fails if a citation doesn&apos;t resolve.</p>
         </div>
         <div className="skills-list" data-reveal>
           {modules.map(([n, title, text, path]) => (
