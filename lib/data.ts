@@ -243,6 +243,17 @@ export const work = [
     cta: "View on GitHub",
     tone: ["#12262a", "#8fe3c8"],
   },
+  {
+    n: "19",
+    name: "AI Governance Kit",
+    slug: "ai-governance-kit",
+    kind: "ai",
+    tag: "AI governance · POPIA-first, enforced in code",
+    desc: "A gateway that blocks card numbers and masks POPIA identifiers before prompts reach AI, controls mapped to six frameworks with test evidence, and a verified team training pack.",
+    href: "/ai-governance",
+    cta: "Read the case study",
+    tone: ["#1c2235", "#9fd0ff"],
+  },
 ];
 
 export const experience = [

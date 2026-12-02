@@ -55,7 +55,8 @@ function Card({ p, featured }: { p: Project; featured?: boolean }) {
     </>
   );
   return p.href ? (
-    <a className={`project-card ${featured ? "is-featured" : ""}`} href={p.href} target="_blank" rel="noreferrer" data-reveal>{body}</a>
+    <a className={`project-card ${featured ? "is-featured" : ""}`} href={p.href} data-reveal
+      {...(p.href.startsWith("/") ? {} : { target: "_blank", rel: "noreferrer" })}>{body}</a>
   ) : (
     <article className={`project-card ${featured ? "is-featured" : ""}`} data-reveal>{body}</article>
   );
