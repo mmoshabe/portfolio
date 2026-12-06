@@ -254,6 +254,17 @@ export const work = [
     cta: "Read the case study",
     tone: ["#1c2235", "#9fd0ff"],
   },
+  {
+    n: "20",
+    name: "Brand Prospector",
+    slug: "brand-prospector",
+    kind: "ai",
+    tag: "Implementation · Claude + Salesforce",
+    desc: "Sales requests brand research from a button in Salesforce; Claude researches with a source for every fact, code checks the outreach draft, a person approves, and validation rules make that approval impossible to skip. Flows, an approval process and products, deployed as code.",
+    href: "https://github.com/mmoshabe/brand-prospector",
+    cta: "View on GitHub",
+    tone: ["#0f2438", "#7cc4f2"],
+  },
 ];
 
 export const experience = [
