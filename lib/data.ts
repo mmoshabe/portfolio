@@ -265,6 +265,17 @@ export const work = [
     cta: "View on GitHub",
     tone: ["#0f2438", "#7cc4f2"],
   },
+  {
+    n: "21",
+    name: "Outreach Hub",
+    slug: "outreach-hub",
+    kind: "ai",
+    tag: "Implementation · Claude + Outlook",
+    desc: "One shared prospecting workflow for a sales team where everyone ran their own AI agent. Salespeople stay in Outlook; a shared list stops two people approaching the same brand, and AI drafts are checked in code before they reach the Drafts folder. Fictional data.",
+    href: "https://github.com/mmoshabe/outreach-hub",
+    cta: "View on GitHub",
+    tone: ["#1c2a1f", "#8fd19e"],
+  },
 ];
 
 export const experience = [
